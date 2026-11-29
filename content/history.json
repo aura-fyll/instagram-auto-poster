@@ -3478,6 +3478,29 @@
       "pinterest_pin_id": "1021543128002130962",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-11-29T16:04:14Z"
+    },
+    {
+      "id": "2026-11-29-1-video",
+      "date": "2026-11-29",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 4,
+      "hook_text": "What a $500 website actually gets you",
+      "image_headline": "What a $500 website actually gets you",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "17921512929515855",
+      "pinterest_pin_id": "1021543128002136211",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-11-29/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-11-29/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-11-29",
+      "duration": 25.25,
+      "size_mb": 2.3,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-11-29T18:53:43Z"
     }
   ]
 }
