@@ -1,0 +1,27 @@
+{
+  "id": "2026-11-29-4",
+  "date": "2026-11-29",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 15,
+  "seed_fact": "Webhooks + Actions: client fills a form on their site, a workflow generates a PDF quote and emails it.",
+  "fresh_tip": false,
+  "image_headline": "Instant Quotes, Zero Hassle",
+  "caption": "Tired of waiting days for a project estimate? With a simple form on your site, a behind-the-scenes workflow creates a PDF quote and emails it to you instantly—no manual back-and-forth. DM me to set up a fast-response website that wins you clients.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteautomation #digitalmarketing",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteautomation",
+    "#digitalmarketing"
+  ],
+  "image_file": "content/images/2026-11-29-4.png",
+  "image_filename": "2026-11-29-4.png",
+  "story_image_filename": "2026-11-29-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "stats_callout",
+  "style_index": 4,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/e1c804c95853a9c093c09bccde4ccf168053d1ad/content/images/2026-11-29-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/e1c804c95853a9c093c09bccde4ccf168053d1ad/content/images/2026-11-29-4-story.png"
+}

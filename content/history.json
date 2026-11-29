@@ -3459,6 +3459,25 @@
       "size_mb": 2.5,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
       "recorded_at": "2026-11-29T10:52:30Z"
+    },
+    {
+      "id": "2026-11-29-4",
+      "date": "2026-11-29",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 15,
+      "seed_fact": "Webhooks + Actions: client fills a form on their site, a workflow generates a PDF quote and emails it.",
+      "fresh_tip": false,
+      "image_style": "stats_callout",
+      "image_headline": "Instant Quotes, Zero Hassle",
+      "status": "published",
+      "media_id": "18032776886913843",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/e1c804c95853a9c093c09bccde4ccf168053d1ad/content/images/2026-11-29-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-11-29T16:04:11Z",
+      "pinterest_pin_id": "1021543128002130962",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-11-29T16:04:14Z"
     }
   ]
 }
