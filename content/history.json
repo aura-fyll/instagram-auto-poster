@@ -3501,6 +3501,29 @@
       "size_mb": 2.3,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-11-29T18:53:43Z"
+    },
+    {
+      "id": "2026-11-30-1-video",
+      "date": "2026-11-30",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 5,
+      "hook_text": "Your competitors' websites are stealing your clients",
+      "image_headline": "Your competitors' websites are stealing your clients",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18471871003187940",
+      "pinterest_pin_id": "1021543128002158842",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-11-30/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-11-30/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-11-30",
+      "duration": 28.61,
+      "size_mb": 2.8,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-11-30T12:07:56Z"
     }
   ]
 }

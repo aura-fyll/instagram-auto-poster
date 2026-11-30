@@ -1,0 +1,28 @@
+{
+  "id": "2026-11-30-1-video",
+  "date": "2026-11-30",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 5,
+  "episode_total": 30,
+  "hook_text": "Your competitors' websites are stealing your clients",
+  "caption": "Your competitors' websites are stealing your clients\n\n1. They look better — Customers judge in 3 seconds\n2. They load faster — Speed = trust\n3. They rank higher — Google picks them first\n\nDM me to beat them\n\n#webdesign #smallbusiness #freelance #websiteredesign #competitive",
+  "hashtags": [
+    "webdesign",
+    "smallbusiness",
+    "freelance",
+    "websiteredesign",
+    "competitive"
+  ],
+  "cta_text": "DM me to beat them",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-11-30/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-11-30/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-11-30",
+  "duration": 28.61,
+  "size_mb": 2.8,
+  "handle": "@visualhookdesign",
+  "fresh_episode": false,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}
