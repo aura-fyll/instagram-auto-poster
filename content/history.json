@@ -3524,6 +3524,29 @@
       "size_mb": 2.8,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-11-30T12:07:56Z"
+    },
+    {
+      "id": "2026-12-01-1-video",
+      "date": "2026-12-01",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 6,
+      "hook_text": "I redesigned this in 2 weeks — sales doubled",
+      "image_headline": "I redesigned this in 2 weeks — sales doubled",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18017103554763268",
+      "pinterest_pin_id": "1021543128002181378",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-01/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-01/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-01",
+      "duration": 24.68,
+      "size_mb": 2.4,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-01T05:42:19Z"
     }
   ]
 }
