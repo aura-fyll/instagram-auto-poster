@@ -3570,6 +3570,25 @@
       "size_mb": 2.6,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-02T04:09:06Z"
+    },
+    {
+      "id": "2026-12-02-2",
+      "date": "2026-12-02",
+      "slot": 2,
+      "topic": "Website Mistakes Losing You Clients",
+      "fact_index": 18,
+      "seed_fact": "Wall-of-text paragraphs (10+ lines) scare readers away. Break them into 2-3 line chunks.",
+      "fresh_tip": false,
+      "image_style": "before_after",
+      "image_headline": "Your site’s copy is turning customers away",
+      "status": "published",
+      "media_id": "18096873128193382",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d44792be5f0badf4fadbddc1aeaea50009f03988/content/images/2026-12-02-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-02T08:12:14Z",
+      "pinterest_pin_id": "1021543128002214458",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-02T08:12:18Z"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-02-2",
+  "date": "2026-12-02",
+  "slot": 2,
+  "topic": "Website Mistakes Losing You Clients",
+  "fact_index": 18,
+  "seed_fact": "Wall-of-text paragraphs (10+ lines) scare readers away. Break them into 2-3 line chunks.",
+  "fresh_tip": false,
+  "image_headline": "Your site’s copy is turning customers away",
+  "caption": "Ever notice visitors leaving after just a glance? Long blocks of text are hard to read on screens. Splitting copy into short, bite‑size paragraphs keeps eyes moving and encourages action. DM me for a quick site scan and see how easy it is to boost readability.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteredesign #digitalmarketing",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteredesign",
+    "#digitalmarketing"
+  ],
+  "image_file": "content/images/2026-12-02-2.png",
+  "image_filename": "2026-12-02-2.png",
+  "story_image_filename": "2026-12-02-2-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "before_after",
+  "style_index": 2,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d44792be5f0badf4fadbddc1aeaea50009f03988/content/images/2026-12-02-2.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d44792be5f0badf4fadbddc1aeaea50009f03988/content/images/2026-12-02-2-story.png"
+}
