@@ -3547,6 +3547,29 @@
       "size_mb": 2.4,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-01T05:42:19Z"
+    },
+    {
+      "id": "2026-12-02-1-video",
+      "date": "2026-12-02",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 7,
+      "hook_text": "Stop renting your audience from Instagram",
+      "image_headline": "Stop renting your audience from Instagram",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18061326755568341",
+      "pinterest_pin_id": "1021543128002210247",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-02/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-02/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-02",
+      "duration": 28.78,
+      "size_mb": 2.6,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-02T04:09:06Z"
     }
   ]
 }
