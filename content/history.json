@@ -3612,6 +3612,25 @@
       "size_mb": 2.3,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-03T00:56:07Z"
+    },
+    {
+      "id": "2026-12-03-2",
+      "date": "2026-12-03",
+      "slot": 2,
+      "topic": "How Long A Website Takes",
+      "fact_index": 12,
+      "seed_fact": "If your designer says '2 days', they're using a template. Real custom design takes longer.",
+      "fresh_tip": false,
+      "image_style": "palette_typography",
+      "image_headline": "Custom sites aren’t built in 2 days",
+      "status": "published",
+      "media_id": "17890048236625817",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/21edfc0e0c37a47752aab39396bca5ceb9a438c7/content/images/2026-12-03-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-03T08:46:59Z",
+      "pinterest_pin_id": "1021543128002245838",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-03T08:47:03Z"
     }
   ]
 }
