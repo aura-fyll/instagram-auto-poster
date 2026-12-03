@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-03-1-video",
+  "date": "2026-12-03",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 8,
+  "episode_total": 30,
+  "hook_text": "5 signs you need a website redesign",
+  "caption": "5 signs you need a website redesign\n\n1. Slow load — Takes more than 3 seconds\n2. Not mobile — Looks broken on phone\n3. No leads — Visitors don't convert\n\nDM me for a free audit\n\n#webdesign #websiteredesign #smallbusiness #uxdesign #freelance",
+  "hashtags": [
+    "webdesign",
+    "websiteredesign",
+    "smallbusiness",
+    "uxdesign",
+    "freelance"
+  ],
+  "cta_text": "DM me for a free audit",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-03/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-03/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-03",
+  "duration": 24.46,
+  "size_mb": 2.3,
+  "handle": "@visualhookdesign",
+  "fresh_episode": false,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

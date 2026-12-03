@@ -3589,6 +3589,29 @@
       "pinterest_pin_id": "1021543128002214458",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-02T08:12:18Z"
+    },
+    {
+      "id": "2026-12-03-1-video",
+      "date": "2026-12-03",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 8,
+      "hook_text": "5 signs you need a website redesign",
+      "image_headline": "5 signs you need a website redesign",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18110790923576598",
+      "pinterest_pin_id": "1021543128002237595",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-03/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-03/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-03",
+      "duration": 24.46,
+      "size_mb": 2.3,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-03T00:56:07Z"
     }
   ]
 }
