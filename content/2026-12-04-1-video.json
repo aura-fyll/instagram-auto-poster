@@ -7,21 +7,21 @@
   "topic_pill": "DAILY WEB DESIGN",
   "episode_number": 9,
   "episode_total": 31,
-  "hook_text": "Make your buttons feel alive instantly",
-  "caption": "Make your buttons feel alive instantly\n\n1. Add subtle hover — Smooth color shift on hover\n2. Scale on hover — Slight grow effect on mouseover\n3. Respect motion prefs — Disable animations for reduced motion\n\nAdd these button tricks today\n\n#webdesign #css #frontend #ui #animation",
+  "hook_text": "Make your buttons feel alive on every device",
+  "caption": "Make your buttons feel alive on every device\n\n1. Smooth hover — Add a gentle transition\n2. Responsive size — Scale with clamp\n3. Accessible focus — Show outline on keyboard\n\nTry this on your next button\n\n#webdesign #css #ui #frontendtips #smallbusiness",
   "hashtags": [
     "webdesign",
     "css",
-    "frontend",
     "ui",
-    "animation"
+    "frontendtips",
+    "smallbusiness"
   ],
-  "cta_text": "Add these button tricks today",
+  "cta_text": "Try this on your next button",
   "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-04/web-design.mp4",
   "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-04/web-design-cover.jpg",
   "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-04",
-  "duration": 33.51,
-  "size_mb": 3.4,
+  "duration": 29.53,
+  "size_mb": 3.0,
   "handle": "@visualhookdesign",
   "fresh_episode": true,
   "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
