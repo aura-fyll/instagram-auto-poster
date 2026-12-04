@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-04-1-video",
+  "date": "2026-12-04",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 9,
+  "episode_total": 30,
+  "hook_text": "I make websites that work while you sleep",
+  "caption": "I make websites that work while you sleep\n\n1. 24/7 sales — Site never closes\n2. Auto booking — Clients book themselves\n3. Email capture — Build your list\n\nDM me to automate yours\n\n#webdesign #smallbusiness #freelance #businesswebsite #automation",
+  "hashtags": [
+    "webdesign",
+    "smallbusiness",
+    "freelance",
+    "businesswebsite",
+    "automation"
+  ],
+  "cta_text": "DM me to automate yours",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-04/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-04/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-04",
+  "duration": 24.97,
+  "size_mb": 2.3,
+  "handle": "@visualhookdesign",
+  "fresh_episode": false,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}
