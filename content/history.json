@@ -3654,6 +3654,25 @@
       "size_mb": 2.3,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-04T03:32:21Z"
+    },
+    {
+      "id": "2026-12-04-4",
+      "date": "2026-12-04",
+      "slot": 4,
+      "topic": "Signs You Need A Redesign",
+      "fact_index": 19,
+      "seed_fact": "Site was built on a defunct platform (Wix Editor X, old Weebly)? Migrate before it shuts down.",
+      "fresh_tip": true,
+      "image_style": "stats_callout",
+      "image_headline": "Your site’s on a dying platform",
+      "status": "published",
+      "media_id": "18292154671288485",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/c6af9d7d8ce847b228a72c8af6dafc25c1150f4f/content/images/2026-12-04-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-04T15:44:03Z",
+      "pinterest_pin_id": "1021543128002285645",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-04T15:44:08Z"
     }
   ]
 }
