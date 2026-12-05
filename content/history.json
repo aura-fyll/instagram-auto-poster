@@ -3696,6 +3696,25 @@
       "size_mb": 2.4,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
       "recorded_at": "2026-12-05T11:04:46Z"
+    },
+    {
+      "id": "2026-12-05-4",
+      "date": "2026-12-05",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 16,
+      "seed_fact": "Staging environments per branch: each feature gets its own URL. Test before clients ever see it.",
+      "fresh_tip": false,
+      "image_style": "browser_hero",
+      "image_headline": "Launch Updates Without Surprises",
+      "status": "published",
+      "media_id": "17972731830198834",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/acffe9c60cacba6fe27e47ba696ad5ca123e17f8/content/images/2026-12-05-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-05T16:10:24Z",
+      "pinterest_pin_id": "1021543128002317580",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-05T16:10:29Z"
     }
   ]
 }
