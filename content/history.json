@@ -3715,6 +3715,29 @@
       "pinterest_pin_id": "1021543128002317580",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-05T16:10:29Z"
+    },
+    {
+      "id": "2026-12-05-1-video",
+      "date": "2026-12-05",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 10,
+      "hook_text": "Your website should be your best salesperson",
+      "image_headline": "Your website should be your best salesperson",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18109874927204297",
+      "pinterest_pin_id": "1021543128002323187",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-05/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-05/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-05",
+      "duration": 25.49,
+      "size_mb": 2.5,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-05T18:55:55Z"
     }
   ]
 }
