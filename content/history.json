@@ -3673,6 +3673,29 @@
       "pinterest_pin_id": "1021543128002285645",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-04T15:44:08Z"
+    },
+    {
+      "id": "2026-12-05-3-video",
+      "date": "2026-12-05",
+      "slot": "video",
+      "type": "video",
+      "topic": "github-freelancing",
+      "topic_pill": "GITHUB x FREELANCING",
+      "episode_number": 21,
+      "hook_text": "I make your business run without you",
+      "image_headline": "I make your business run without you",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18115018223081417",
+      "pinterest_pin_id": "1021543128002310657",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-05/github-freelancing.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-05/github-freelancing-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-05",
+      "duration": 23.33,
+      "size_mb": 2.4,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
+      "recorded_at": "2026-12-05T11:04:46Z"
     }
   ]
 }
