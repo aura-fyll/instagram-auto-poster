@@ -3780,6 +3780,29 @@
       "pinterest_pin_id": "1021543128002349207",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-06T16:12:32Z"
+    },
+    {
+      "id": "2026-12-06-1-video",
+      "date": "2026-12-06",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 11,
+      "hook_text": "What websites really cost in 2026",
+      "image_headline": "What websites really cost in 2026",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18104707919409763",
+      "pinterest_pin_id": "1021543128002353143",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-06/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-06/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-06",
+      "duration": 25.54,
+      "size_mb": 2.3,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-06T18:53:19Z"
     }
   ]
 }
