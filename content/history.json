@@ -3738,6 +3738,29 @@
       "size_mb": 2.5,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-05T18:55:55Z"
+    },
+    {
+      "id": "2026-12-06-3-video",
+      "date": "2026-12-06",
+      "slot": "video",
+      "type": "video",
+      "topic": "github-freelancing",
+      "topic_pill": "GITHUB x FREELANCING",
+      "episode_number": 22,
+      "hook_text": "I automate the boring parts of your business",
+      "image_headline": "I automate the boring parts of your business",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "17921554467540756",
+      "pinterest_pin_id": "1021543128002341703",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-06/github-freelancing.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-06/github-freelancing-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-06",
+      "duration": 25.06,
+      "size_mb": 2.5,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
+      "recorded_at": "2026-12-06T10:46:00Z"
     }
   ]
 }
