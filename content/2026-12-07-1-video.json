@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-07-1-video",
+  "date": "2026-12-07",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 12,
+  "episode_total": 30,
+  "hook_text": "I built this in a week — it brings 5 leads a day",
+  "caption": "I built this in a week — it brings 5 leads a day\n\n1. Local SEO — Google map pack traffic\n2. Clear CTA — One tap to call\n3. Fast load — Under 2 seconds\n\nDM me for yours\n\n#webdesign #smallbusiness #freelance #localseo #leadgen",
+  "hashtags": [
+    "webdesign",
+    "smallbusiness",
+    "freelance",
+    "localseo",
+    "leadgen"
+  ],
+  "cta_text": "DM me for yours",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-07/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-07/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-07",
+  "duration": 23.02,
+  "size_mb": 2.1,
+  "handle": "@visualhookdesign",
+  "fresh_episode": false,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

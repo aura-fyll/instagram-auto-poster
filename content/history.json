@@ -3826,6 +3826,29 @@
       "size_mb": 3.5,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
       "recorded_at": "2026-12-07T11:58:50Z"
+    },
+    {
+      "id": "2026-12-07-1-video",
+      "date": "2026-12-07",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 12,
+      "hook_text": "I built this in a week — it brings 5 leads a day",
+      "image_headline": "I built this in a week — it brings 5 leads a day",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "17920911789555127",
+      "pinterest_pin_id": "1021543128002385646",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-07/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-07/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-07",
+      "duration": 23.02,
+      "size_mb": 2.1,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-07T20:38:19Z"
     }
   ]
 }
