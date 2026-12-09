@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-09-4",
+  "date": "2026-12-09",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 21,
+  "seed_fact": "Wiki pages per client: documentation, meeting notes, decisions — all in one place, version-controlled.",
+  "fresh_tip": false,
+  "image_headline": "Never Lose a Project Detail Again",
+  "caption": "Ever feel like important website decisions get lost in endless email threads? I keep every client's notes, meeting minutes, and approvals in a single, version-controlled wiki so you always know what's approved and what's next. DM me to streamline your next site.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteaudit #digitalpresence",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteaudit",
+    "#digitalpresence"
+  ],
+  "image_file": "content/images/2026-12-09-4.png",
+  "image_filename": "2026-12-09-4.png",
+  "story_image_filename": "2026-12-09-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "palette_typography",
+  "style_index": 3,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/172924c60bab2a91b02c82f3a4cc7bd465c3b9e7/content/images/2026-12-09-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/172924c60bab2a91b02c82f3a4cc7bd465c3b9e7/content/images/2026-12-09-4-story.png"
+}

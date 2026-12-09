@@ -3895,6 +3895,25 @@
       "size_mb": 3.4,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-09T01:17:56Z"
+    },
+    {
+      "id": "2026-12-09-4",
+      "date": "2026-12-09",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 21,
+      "seed_fact": "Wiki pages per client: documentation, meeting notes, decisions — all in one place, version-controlled.",
+      "fresh_tip": false,
+      "image_style": "palette_typography",
+      "image_headline": "Never Lose a Project Detail Again",
+      "status": "published",
+      "media_id": "17894229147469316",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/172924c60bab2a91b02c82f3a4cc7bd465c3b9e7/content/images/2026-12-09-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-09T15:17:01Z",
+      "pinterest_pin_id": "1021543128002439949",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-09T15:17:07Z"
     }
   ]
 }
