@@ -3914,6 +3914,29 @@
       "pinterest_pin_id": "1021543128002439949",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-09T15:17:07Z"
+    },
+    {
+      "id": "2026-12-09-1-video",
+      "date": "2026-12-09",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 14,
+      "hook_text": "I fix websites that look like this",
+      "image_headline": "I fix websites that look like this",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18657067786016790",
+      "pinterest_pin_id": "1021543128002450135",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-09/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-09/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-09",
+      "duration": 24.39,
+      "size_mb": 2.3,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-09T22:14:08Z"
     }
   ]
 }
