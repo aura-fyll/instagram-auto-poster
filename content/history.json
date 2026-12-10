@@ -3937,6 +3937,29 @@
       "size_mb": 2.3,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-09T22:14:08Z"
+    },
+    {
+      "id": "2026-12-10-1-video",
+      "date": "2026-12-10",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 15,
+      "hook_text": "Make your buttons feel alive instantly",
+      "image_headline": "Make your buttons feel alive instantly",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18123636589963958",
+      "pinterest_pin_id": "1021543128002454197",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-10/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-10/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-10",
+      "duration": 28.13,
+      "size_mb": 2.9,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-10T01:07:04Z"
     }
   ]
 }
