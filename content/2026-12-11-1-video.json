@@ -7,21 +7,21 @@
   "topic_pill": "DAILY WEB DESIGN",
   "episode_number": 16,
   "episode_total": 31,
-  "hook_text": "Turn boring scrolls into smooth experiences",
-  "caption": "Turn boring scrolls into smooth experiences\n\n1. Smooth Scroll — Add native scrolling with minimal code\n2. Lazy Images — Load pictures only when they appear\n3. Responsive Typography — Scale text fluidly across devices\n\nTry these tricks on your next site\n\n#css #webdesign #frontend #ui #tips",
+  "hook_text": "Give your forms a glow that grabs attention",
+  "caption": "Give your forms a glow that grabs attention\n\n1. Focus Glow — Add subtle box‑shadow on focus\n2. Transition Speed — Smooth transition for focus\n3. Accessible Color — Use accessible contrast\n\nTry it on your site today\n\n#css #webdesign #frontend #uidesign #smallbusiness",
   "hashtags": [
     "css",
     "webdesign",
     "frontend",
-    "ui",
-    "tips"
+    "uidesign",
+    "smallbusiness"
   ],
-  "cta_text": "Try these tricks on your next site",
+  "cta_text": "Try it on your site today",
   "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-11/web-design.mp4",
   "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-11/web-design-cover.jpg",
   "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-11",
-  "duration": 36.53,
-  "size_mb": 3.5,
+  "duration": 28.85,
+  "size_mb": 3.0,
   "handle": "@visualhookdesign",
   "fresh_episode": true,
   "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
