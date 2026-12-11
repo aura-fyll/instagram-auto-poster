@@ -3983,6 +3983,25 @@
       "size_mb": 3.5,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-11T03:49:37Z"
+    },
+    {
+      "id": "2026-12-11-2",
+      "date": "2026-12-11",
+      "slot": 2,
+      "topic": "How Long A Website Takes",
+      "fact_index": 15,
+      "seed_fact": "Domain transfer + DNS propagation adds 24-48 hours to launch. Plan for it.",
+      "fresh_tip": false,
+      "image_style": "stats_callout",
+      "image_headline": "Don’t Let Launch Delays Stall Sales",
+      "status": "published",
+      "media_id": "18119118239335210",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/c965425eceead90aca4e5c1b958eb5fb06da0ed6/content/images/2026-12-11-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-11T07:32:55Z",
+      "pinterest_pin_id": "1021543128002488829",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-11T07:32:59Z"
     }
   ]
 }

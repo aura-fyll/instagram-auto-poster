@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-11-2",
+  "date": "2026-12-11",
+  "slot": 2,
+  "topic": "How Long A Website Takes",
+  "fact_index": 15,
+  "seed_fact": "Domain transfer + DNS propagation adds 24-48 hours to launch. Plan for it.",
+  "fresh_tip": false,
+  "image_headline": "Don’t Let Launch Delays Stall Sales",
+  "caption": "Ready to go live but worried about hidden delays? Even after your site is built, moving the domain and updating DNS can take 24‑48 hours before it’s reachable to customers. Plan for that buffer so your launch date stays on target. Want a smooth launch without surprises? DM me.\n\n#webdesign #smallbusiness #freelancewebdesigner #websitelaunch #digitalpresence",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websitelaunch",
+    "#digitalpresence"
+  ],
+  "image_file": "content/images/2026-12-11-2.png",
+  "image_filename": "2026-12-11-2.png",
+  "story_image_filename": "2026-12-11-2-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "stats_callout",
+  "style_index": 4,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/c965425eceead90aca4e5c1b958eb5fb06da0ed6/content/images/2026-12-11-2.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/c965425eceead90aca4e5c1b958eb5fb06da0ed6/content/images/2026-12-11-2-story.png"
+}
