@@ -3960,6 +3960,29 @@
       "size_mb": 2.9,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-10T01:07:04Z"
+    },
+    {
+      "id": "2026-12-11-1-video",
+      "date": "2026-12-11",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 16,
+      "hook_text": "Turn boring scrolls into smooth experiences",
+      "image_headline": "Turn boring scrolls into smooth experiences",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "17921949681548751",
+      "pinterest_pin_id": "1021543128002485669",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-11/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-11/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-11",
+      "duration": 36.53,
+      "size_mb": 3.5,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-11T03:49:37Z"
     }
   ]
 }
