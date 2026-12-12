@@ -4025,6 +4025,25 @@
       "size_mb": 3.2,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-12T00:18:55Z"
+    },
+    {
+      "id": "2026-12-12-2",
+      "date": "2026-12-12",
+      "slot": 2,
+      "topic": "Website Mistakes Losing You Clients",
+      "fact_index": 4,
+      "seed_fact": "No contact form? Customers won't dig for your email. Make it one tap to reach you.",
+      "fresh_tip": false,
+      "image_style": "browser_hero",
+      "image_headline": "One tap, more clients",
+      "status": "published",
+      "media_id": "17993642268092773",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/c420909ebdfab1038efb68d14f2fecefc4be1daf/content/images/2026-12-12-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-12T07:33:45Z",
+      "pinterest_pin_id": "1021543128002516729",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-12T07:33:48Z"
     }
   ]
 }
