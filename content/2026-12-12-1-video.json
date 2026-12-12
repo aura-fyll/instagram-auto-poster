@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-12-1-video",
+  "date": "2026-12-12",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 17,
+  "episode_total": 31,
+  "hook_text": "Give your site instant visual feedback",
+  "caption": "Give your site instant visual feedback\n\n1. Hover color shift — Change color on hover for buttons\n2. Scale on hover — Slightly enlarge elements when hovered\n3. Transition smoothness — Add transition for all hover changes\n\nTry these hover tricks now\n\n#css #webdesign #frontend #uidesign #smallbusiness",
+  "hashtags": [
+    "css",
+    "webdesign",
+    "frontend",
+    "uidesign",
+    "smallbusiness"
+  ],
+  "cta_text": "Try these hover tricks now",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-12/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-12/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-12",
+  "duration": 30.56,
+  "size_mb": 3.2,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

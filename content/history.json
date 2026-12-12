@@ -4002,6 +4002,29 @@
       "pinterest_pin_id": "1021543128002488829",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-11T07:32:59Z"
+    },
+    {
+      "id": "2026-12-12-1-video",
+      "date": "2026-12-12",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 17,
+      "hook_text": "Give your site instant visual feedback",
+      "image_headline": "Give your site instant visual feedback",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18006113406022423",
+      "pinterest_pin_id": "1021543128002509335",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-12/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-12/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-12",
+      "duration": 30.56,
+      "size_mb": 3.2,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-12T00:18:55Z"
     }
   ]
 }
