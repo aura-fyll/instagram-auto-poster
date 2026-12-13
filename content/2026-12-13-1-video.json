@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-13-1-video",
+  "date": "2026-12-13",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 18,
+  "episode_total": 31,
+  "hook_text": "Add instant dark mode with one CSS line",
+  "caption": "Add instant dark mode with one CSS line\n\n1. Use prefers-color-scheme — Detect user’s OS dark preference\n2. Define CSS variables — Swap colors via custom properties\n3. Add transition — Smooth color change between themes\n\nTry dark mode on your site today\n\n#css #darkmode #webdesign #frontend #uidevelopment",
+  "hashtags": [
+    "css",
+    "darkmode",
+    "webdesign",
+    "frontend",
+    "uidevelopment"
+  ],
+  "cta_text": "Try dark mode on your site today",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-13/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-13/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-13",
+  "duration": 29.62,
+  "size_mb": 3.3,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}
