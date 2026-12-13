@@ -4067,6 +4067,25 @@
       "size_mb": 3.3,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-13T02:16:03Z"
+    },
+    {
+      "id": "2026-12-13-4",
+      "date": "2026-12-13",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 2,
+      "seed_fact": "Issue templates turn 'it broke' into structured bug reports with steps, screenshots, and browser info.",
+      "fresh_tip": false,
+      "image_style": "browser_hero",
+      "image_headline": "Stop Guessing When Site Breaks",
+      "status": "published",
+      "media_id": "18111029078369530",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/658800ae44df18e1922a5d14a29be3a94ad529df/content/images/2026-12-13-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-13T16:28:27Z",
+      "pinterest_pin_id": "1021543128002559368",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-13T16:28:30Z"
     }
   ]
 }

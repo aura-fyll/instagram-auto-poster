@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-13-4",
+  "date": "2026-12-13",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 2,
+  "seed_fact": "Issue templates turn 'it broke' into structured bug reports with steps, screenshots, and browser info.",
+  "fresh_tip": false,
+  "image_headline": "Stop Guessing When Site Breaks",
+  "caption": "Ever get a vague “my site is down” message? A simple bug‑report template asks users for steps, screenshots, and browser info, turning chaos into clear fixes and saving you time and money. DM me to build a site that reports issues the right way.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteaudit #onlinesuccess",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteaudit",
+    "#onlinesuccess"
+  ],
+  "image_file": "content/images/2026-12-13-4.png",
+  "image_filename": "2026-12-13-4.png",
+  "story_image_filename": "2026-12-13-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "browser_hero",
+  "style_index": 0,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/658800ae44df18e1922a5d14a29be3a94ad529df/content/images/2026-12-13-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/658800ae44df18e1922a5d14a29be3a94ad529df/content/images/2026-12-13-4-story.png"
+}
