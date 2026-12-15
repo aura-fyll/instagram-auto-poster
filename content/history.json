@@ -4151,6 +4151,29 @@
       "pinterest_pin_id": "1021543128002607198",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-15T07:54:58Z"
+    },
+    {
+      "id": "2026-12-15-3-video",
+      "date": "2026-12-15",
+      "slot": "video",
+      "type": "video",
+      "topic": "github-freelancing",
+      "topic_pill": "GITHUB x FREELANCING",
+      "episode_number": 2,
+      "hook_text": "I set up automations that save you 10 hours a week",
+      "image_headline": "I set up automations that save you 10 hours a week",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18001348428112096",
+      "pinterest_pin_id": "1021543128002611173",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-15/github-freelancing.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-15/github-freelancing-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-15",
+      "duration": 25.28,
+      "size_mb": 2.8,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
+      "recorded_at": "2026-12-15T11:58:56Z"
     }
   ]
 }
