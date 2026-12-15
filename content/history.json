@@ -4132,6 +4132,25 @@
       "size_mb": 3.2,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-15T03:21:59Z"
+    },
+    {
+      "id": "2026-12-15-2",
+      "date": "2026-12-15",
+      "slot": 2,
+      "topic": "How Long A Website Takes",
+      "fact_index": 17,
+      "seed_fact": "If your designer ghosts you mid-project, you own what's been delivered. Get a kill-fee clause.",
+      "fresh_tip": false,
+      "image_style": "before_after",
+      "image_headline": "Avoid Stalled Website Projects",
+      "status": "published",
+      "media_id": "18140131426813003",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/38c701c170d63a5dec774a5604b96f8bdd7647df/content/images/2026-12-15-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-15T07:54:54Z",
+      "pinterest_pin_id": "1021543128002607198",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-15T07:54:58Z"
     }
   ]
 }
