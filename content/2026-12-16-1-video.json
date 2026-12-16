@@ -7,21 +7,21 @@
   "topic_pill": "DAILY WEB DESIGN",
   "episode_number": 21,
   "episode_total": 31,
-  "hook_text": "Turn any section into a sleek CSS card",
-  "caption": "Turn any section into a sleek CSS card\n\n1. Add subtle shadow — Creates depth without heavy graphics\n2. Round the corners — Softens edges for modern look\n3. Hover lift — Adds subtle motion on hover\n\nTry the card effect today\n\n#css #webdesign #frontend #ui #webtips",
+  "hook_text": "Give your text instant size flexibility",
+  "caption": "Give your text instant size flexibility\n\n1. Fluid Font Size — Responsive typography using clamp function\n2. One-Line Grid — Two-column layout in a single rule\n3. Visible Focus — Custom outline for keyboard users\n\nTry these tricks on your site today\n\n#css #webdesign #frontend #responsive #ui",
   "hashtags": [
     "css",
     "webdesign",
     "frontend",
-    "ui",
-    "webtips"
+    "responsive",
+    "ui"
   ],
-  "cta_text": "Try the card effect today",
+  "cta_text": "Try these tricks on your site today",
   "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-16/web-design.mp4",
   "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-16/web-design-cover.jpg",
   "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-16",
-  "duration": 31.01,
-  "size_mb": 3.2,
+  "duration": 31.69,
+  "size_mb": 3.3,
   "handle": "@visualhookdesign",
   "fresh_episode": true,
   "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
