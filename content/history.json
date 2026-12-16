@@ -4174,6 +4174,29 @@
       "size_mb": 2.8,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
       "recorded_at": "2026-12-15T11:58:56Z"
+    },
+    {
+      "id": "2026-12-16-1-video",
+      "date": "2026-12-16",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 21,
+      "hook_text": "Make text dance with pure CSS",
+      "image_headline": "Make text dance with pure CSS",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "17999648355113096",
+      "pinterest_pin_id": "1021543128002630771",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-16/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-16/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-16",
+      "duration": 31.57,
+      "size_mb": 3.3,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-16T02:54:37Z"
     }
   ]
 }
