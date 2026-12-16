@@ -7,21 +7,21 @@
   "topic_pill": "DAILY WEB DESIGN",
   "episode_number": 21,
   "episode_total": 31,
-  "hook_text": "Fluid typography that adapts on any screen",
-  "caption": "Fluid typography that adapts on any screen\n\n1. Use clamp() — Set font-size with a flexible range\n2. Combine min() — Keep headings from getting too big\n3. Add max() — Prevent tiny text on small phones\n\nTry fluid fonts on your site\n\n#css #webdesign #frontend #responsive #typography",
+  "hook_text": "Turn any section into a sleek CSS card",
+  "caption": "Turn any section into a sleek CSS card\n\n1. Add subtle shadow — Creates depth without heavy graphics\n2. Round the corners — Softens edges for modern look\n3. Hover lift — Adds subtle motion on hover\n\nTry the card effect today\n\n#css #webdesign #frontend #ui #webtips",
   "hashtags": [
     "css",
     "webdesign",
     "frontend",
-    "responsive",
-    "typography"
+    "ui",
+    "webtips"
   ],
-  "cta_text": "Try fluid fonts on your site",
+  "cta_text": "Try the card effect today",
   "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-16/web-design.mp4",
   "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-16/web-design-cover.jpg",
   "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-16",
-  "duration": 30.94,
-  "size_mb": 3.0,
+  "duration": 31.01,
+  "size_mb": 3.2,
   "handle": "@visualhookdesign",
   "fresh_episode": true,
   "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
