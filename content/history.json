@@ -4254,6 +4254,29 @@
       "pinterest_pin_id": "1021543128002671034",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-17T14:02:10Z"
+    },
+    {
+      "id": "2026-12-17-1-video",
+      "date": "2026-12-17",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 22,
+      "hook_text": "Stop paying for ads — your website should do this",
+      "image_headline": "Stop paying for ads — your website should do this",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18032620394701214",
+      "pinterest_pin_id": "1021543128002680203",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-17/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-17/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-17",
+      "duration": 24.99,
+      "size_mb": 2.5,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-17T19:41:17Z"
     }
   ]
 }
