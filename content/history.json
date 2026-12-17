@@ -4235,6 +4235,25 @@
       "pinterest_pin_id": "1021543128002665554",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-17T08:44:48Z"
+    },
+    {
+      "id": "2026-12-17-4",
+      "date": "2026-12-17",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 22,
+      "seed_fact": "GitHub Actions caches: cut your CI time from 10 min to 2 min. Free for public repos, cheap for private.",
+      "fresh_tip": false,
+      "image_style": "component_grid",
+      "image_headline": "Launch Updates Faster, Save Money",
+      "status": "published",
+      "media_id": "18241353223318813",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/9325452511b3a784c929ccfc44e292b67ddebda5/content/images/2026-12-17-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-17T14:02:07Z",
+      "pinterest_pin_id": "1021543128002671034",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-17T14:02:10Z"
     }
   ]
 }

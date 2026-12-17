@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-17-4",
+  "date": "2026-12-17",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 22,
+  "seed_fact": "GitHub Actions caches: cut your CI time from 10 min to 2 min. Free for public repos, cheap for private.",
+  "fresh_tip": false,
+  "image_headline": "Launch Updates Faster, Save Money",
+  "caption": "Tired to wait days for website changes? With simple automation, updates can go live in minutes, slashing downtime and saving you money. DM me for a fast, affordable website makeover.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteupdates #automation",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteupdates",
+    "#automation"
+  ],
+  "image_file": "content/images/2026-12-17-4.png",
+  "image_filename": "2026-12-17-4.png",
+  "story_image_filename": "2026-12-17-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "component_grid",
+  "style_index": 5,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/9325452511b3a784c929ccfc44e292b67ddebda5/content/images/2026-12-17-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/9325452511b3a784c929ccfc44e292b67ddebda5/content/images/2026-12-17-4-story.png"
+}
