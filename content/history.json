@@ -4216,6 +4216,25 @@
       "pinterest_pin_id": "1021543128002635283",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-16T07:20:43Z"
+    },
+    {
+      "id": "2026-12-17-2",
+      "date": "2026-12-17",
+      "slot": 2,
+      "topic": "How Long A Website Takes",
+      "fact_index": 19,
+      "seed_fact": "Holidays, sick days, and scope creep all extend timelines. Add 20% buffer to any quote.",
+      "fresh_tip": false,
+      "image_style": "palette_typography",
+      "image_headline": "Avoid surprise delays on launch",
+      "status": "published",
+      "media_id": "18166409794497010",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/a417b71a1c9f21a6da0de672dc9bdadf3ea169f1/content/images/2026-12-17-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-17T08:44:45Z",
+      "pinterest_pin_id": "1021543128002665554",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-17T08:44:48Z"
     }
   ]
 }
