@@ -4277,6 +4277,25 @@
       "size_mb": 2.5,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-17T19:41:17Z"
+    },
+    {
+      "id": "2026-12-18-2",
+      "date": "2026-12-18",
+      "slot": 2,
+      "topic": "Website Mistakes Losing You Clients",
+      "fact_index": 5,
+      "seed_fact": "Auto-playing music or pop-ups on entry annoy visitors. They'll bounce before reading a word.",
+      "fresh_tip": false,
+      "image_style": "palette_typography",
+      "image_headline": "Stop losing customers at first click",
+      "status": "published",
+      "media_id": "18123892630968203",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/290cecf4a83c5ddef408a160aedc27ed6a231787/content/images/2026-12-18-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-18T08:39:03Z",
+      "pinterest_pin_id": "1021543128002695232",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-18T08:39:06Z"
     }
   ]
 }
