@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-18-1-video",
+  "date": "2026-12-18",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 23,
+  "episode_total": 31,
+  "hook_text": "Turn your forms into conversion machines",
+  "caption": "Turn your forms into conversion machines\n\n1. Responsive Input Size — Scale fields fluidly across devices\n2. Focus Highlight — Show users where they’re typing instantly\n3. Submit Button Pulse — Draw attention when form is valid\n\nBoost your leads with smarter forms\n\n#webdesign #css #ui #smallbusiness #leadgeneration",
+  "hashtags": [
+    "webdesign",
+    "css",
+    "ui",
+    "smallbusiness",
+    "leadgeneration"
+  ],
+  "cta_text": "Boost your leads with smarter forms",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-18/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-18/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-18",
+  "duration": 30.75,
+  "size_mb": 3.4,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

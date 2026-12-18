@@ -4296,6 +4296,29 @@
       "pinterest_pin_id": "1021543128002695232",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-18T08:39:06Z"
+    },
+    {
+      "id": "2026-12-18-1-video",
+      "date": "2026-12-18",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 23,
+      "hook_text": "Turn your forms into conversion machines",
+      "image_headline": "Turn your forms into conversion machines",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18228224791341435",
+      "pinterest_pin_id": "1021543128002700146",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-18/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-18/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-18",
+      "duration": 30.75,
+      "size_mb": 3.4,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-18T13:46:09Z"
     }
   ]
 }
