@@ -4338,6 +4338,25 @@
       "pinterest_pin_id": "1021543128002703826",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-18T16:28:48Z"
+    },
+    {
+      "id": "2026-12-19-2",
+      "date": "2026-12-19",
+      "slot": 2,
+      "topic": "How Long A Website Takes",
+      "fact_index": 18,
+      "seed_fact": "Two-week 'sprints' with weekly check-ins beat 8-week silent stretches. Insist on communication.",
+      "fresh_tip": false,
+      "image_style": "palette_typography",
+      "image_headline": "Your Site Ready in 2 Weeks",
+      "status": "published",
+      "media_id": "18123090073815104",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/804bfd4f3d200bef006fe4ccb5d1b57dbd79d270/content/images/2026-12-19-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-19T08:21:24Z",
+      "pinterest_pin_id": "1021543128002727860",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-19T08:21:28Z"
     }
   ]
 }
