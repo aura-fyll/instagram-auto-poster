@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-19-4",
+  "date": "2026-12-19",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 23,
+  "seed_fact": "Milestone-based billing: tie invoice generation to merged PRs. Clients pay for delivered work, not hours.",
+  "fresh_tip": false,
+  "image_headline": "Pay Only for Delivered Features",
+  "caption": "Tired of surprise hourly bills? I use milestone billing—each approved website feature triggers an invoice, so you only pay for work that’s live and adds value. No hidden costs, just results. DM me to start a results‑first redesign.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteredesign #webdev",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteredesign",
+    "#webdev"
+  ],
+  "image_file": "content/images/2026-12-19-4.png",
+  "image_filename": "2026-12-19-4.png",
+  "story_image_filename": "2026-12-19-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "component_grid",
+  "style_index": 5,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/06988b60bb7d09018aa65047d37fe13f23ea89fb/content/images/2026-12-19-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/06988b60bb7d09018aa65047d37fe13f23ea89fb/content/images/2026-12-19-4-story.png"
+}

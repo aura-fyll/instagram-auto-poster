@@ -4380,6 +4380,25 @@
       "size_mb": 3.7,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-19T13:04:06Z"
+    },
+    {
+      "id": "2026-12-19-4",
+      "date": "2026-12-19",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 23,
+      "seed_fact": "Milestone-based billing: tie invoice generation to merged PRs. Clients pay for delivered work, not hours.",
+      "fresh_tip": false,
+      "image_style": "component_grid",
+      "image_headline": "Pay Only for Delivered Features",
+      "status": "published",
+      "media_id": "18203249719347501",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/06988b60bb7d09018aa65047d37fe13f23ea89fb/content/images/2026-12-19-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-19T15:34:45Z",
+      "pinterest_pin_id": "1021543128002736231",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-19T15:34:48Z"
     }
   ]
 }
