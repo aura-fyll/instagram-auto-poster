@@ -4357,6 +4357,29 @@
       "pinterest_pin_id": "1021543128002727860",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-19T08:21:28Z"
+    },
+    {
+      "id": "2026-12-19-1-video",
+      "date": "2026-12-19",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 24,
+      "hook_text": "Make text resize perfectly on any screen",
+      "image_headline": "Make text resize perfectly on any screen",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "17930596728203594",
+      "pinterest_pin_id": "1021543128002733162",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-19/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-19/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-19",
+      "duration": 35.72,
+      "size_mb": 3.7,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-19T13:04:06Z"
     }
   ]
 }

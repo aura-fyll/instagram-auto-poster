@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-19-1-video",
+  "date": "2026-12-19",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 24,
+  "episode_total": 31,
+  "hook_text": "Make text resize perfectly on any screen",
+  "caption": "Make text resize perfectly on any screen\n\n1. Fluid typography — Scale fonts smoothly with clamp\n2. Responsive spacing — Adjust gaps with clamp for consistent layout\n3. Viewport units fallback — Combine clamp with vw for fluid design\n\nTry clamp today, see the difference\n\n#css #webdesign #frontend #responsive #uidesign",
+  "hashtags": [
+    "css",
+    "webdesign",
+    "frontend",
+    "responsive",
+    "uidesign"
+  ],
+  "cta_text": "Try clamp today, see the difference",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-19/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-19/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-19",
+  "duration": 35.72,
+  "size_mb": 3.7,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}
