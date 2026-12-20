@@ -4399,6 +4399,25 @@
       "pinterest_pin_id": "1021543128002736231",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-19T15:34:48Z"
+    },
+    {
+      "id": "2026-12-20-2",
+      "date": "2026-12-20",
+      "slot": 2,
+      "topic": "Website Mistakes Losing You Clients",
+      "fact_index": 16,
+      "seed_fact": "Using a free website builder subdomain (yoursite.wixsite.com) looks unprofessional. Get a real domain.",
+      "fresh_tip": false,
+      "image_style": "stats_callout",
+      "image_headline": "Your domain is costing sales",
+      "status": "published",
+      "media_id": "17957556150083899",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/b4a0df4a95a8f5418c8cc3ab085928664a111799/content/images/2026-12-20-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-20T08:37:32Z",
+      "pinterest_pin_id": "1021543128002760453",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-20T08:37:35Z"
     }
   ]
 }
