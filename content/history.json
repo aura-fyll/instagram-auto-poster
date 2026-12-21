@@ -4483,6 +4483,25 @@
       "size_mb": 2.5,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
       "recorded_at": "2026-12-21T09:28:53Z"
+    },
+    {
+      "id": "2026-12-21-4",
+      "date": "2026-12-21",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 5,
+      "seed_fact": "Template repos give you a new client project in 5 minutes with CI, deploy, and testing pre-wired.",
+      "fresh_tip": false,
+      "image_style": "phone_mobile",
+      "image_headline": "Launch Your Site in Days",
+      "status": "published",
+      "media_id": "18107611898456953",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/3fc43b8de6b8e222fc825ee9c2be3e286e11db99/content/images/2026-12-21-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-21T16:43:28Z",
+      "pinterest_pin_id": "1021543128002802544",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-21T16:43:31Z"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-21-4",
+  "date": "2026-12-21",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 5,
+  "seed_fact": "Template repos give you a new client project in 5 minutes with CI, deploy, and testing pre-wired.",
+  "fresh_tip": false,
+  "image_headline": "Launch Your Site in Days",
+  "caption": "Imagine a brand‑new website up and running before your next promotion. I use ready‑made templates with built‑in testing and automatic launch, so you get a fully functional site fast, without hidden delays. DM me to get your site live quickly.\n\n#webdesign #smallbusiness #freelancewebdesigner #websitegrowth #onlinemarketing",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websitegrowth",
+    "#onlinemarketing"
+  ],
+  "image_file": "content/images/2026-12-21-4.png",
+  "image_filename": "2026-12-21-4.png",
+  "story_image_filename": "2026-12-21-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "phone_mobile",
+  "style_index": 1,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/3fc43b8de6b8e222fc825ee9c2be3e286e11db99/content/images/2026-12-21-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/3fc43b8de6b8e222fc825ee9c2be3e286e11db99/content/images/2026-12-21-4-story.png"
+}
