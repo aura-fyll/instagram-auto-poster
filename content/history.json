@@ -4460,6 +4460,29 @@
       "pinterest_pin_id": "1021543128002769504",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-20T15:47:21Z"
+    },
+    {
+      "id": "2026-12-21-3-video",
+      "date": "2026-12-21",
+      "slot": "video",
+      "type": "video",
+      "topic": "github-freelancing",
+      "topic_pill": "GITHUB x FREELANCING",
+      "episode_number": 8,
+      "hook_text": "I automate your invoices so you never chase payments",
+      "image_headline": "I automate your invoices so you never chase payments",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18017734721766592",
+      "pinterest_pin_id": "1021543128002792921",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-21/github-freelancing.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-21/github-freelancing-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-21",
+      "duration": 23.86,
+      "size_mb": 2.5,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
+      "recorded_at": "2026-12-21T09:28:53Z"
     }
   ]
 }
