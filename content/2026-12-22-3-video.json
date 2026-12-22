@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-22-3-video",
+  "date": "2026-12-22",
+  "slot": "3",
+  "type": "video",
+  "topic": "github-freelancing",
+  "topic_pill": "GITHUB x FREELANCING",
+  "episode_number": 9,
+  "episode_total": 30,
+  "hook_text": "Turn client feedback into actionable GitHub tickets",
+  "caption": "Turn client feedback into actionable GitHub tickets\n\n1. Form to Issue — Turn client feedback forms into GitHub issues automatically\n2. Auto Deploy Staging — Push to staging branch triggers Netlify preview\n3. Backup Assets — Archive design assets to S3 after each release\n\nGrab the workflow template now\n\n#githubactions #freelancetips #webdesign #automation #smallbusiness",
+  "hashtags": [
+    "githubactions",
+    "freelancetips",
+    "webdesign",
+    "automation",
+    "smallbusiness"
+  ],
+  "cta_text": "Grab the workflow template now",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-22/github-freelancing.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-22/github-freelancing-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-22",
+  "duration": 29.26,
+  "size_mb": 3.3,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

@@ -4525,6 +4525,29 @@
       "size_mb": 3.3,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-21T19:58:44Z"
+    },
+    {
+      "id": "2026-12-22-3-video",
+      "date": "2026-12-22",
+      "slot": "video",
+      "type": "video",
+      "topic": "github-freelancing",
+      "topic_pill": "GITHUB x FREELANCING",
+      "episode_number": 9,
+      "hook_text": "Turn client feedback into actionable GitHub tickets",
+      "image_headline": "Turn client feedback into actionable GitHub tickets",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18234174181338182",
+      "pinterest_pin_id": "1021543128002824093",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-22/github-freelancing.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-22/github-freelancing-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-22",
+      "duration": 29.26,
+      "size_mb": 3.3,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
+      "recorded_at": "2026-12-22T09:26:47Z"
     }
   ]
 }
