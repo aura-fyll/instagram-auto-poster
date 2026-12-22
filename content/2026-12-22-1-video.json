@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-22-1-video",
+  "date": "2026-12-22",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 27,
+  "episode_total": 31,
+  "hook_text": "Add subtle depth to elements with box-shadow",
+  "caption": "Add subtle depth to elements with box-shadow\n\n1. Use CSS variables — Define colors once, reuse everywhere\n2. Focus-visible styling — Show clear outlines only when using keyboard\n3. Scroll-snap sections — Create smooth, page-like scrolling sections\n\nTry these CSS tricks today\n\n#css #webdesign #frontend #uidesign #tips",
+  "hashtags": [
+    "css",
+    "webdesign",
+    "frontend",
+    "uidesign",
+    "tips"
+  ],
+  "cta_text": "Try these CSS tricks today",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-22/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-22/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-22",
+  "duration": 31.47,
+  "size_mb": 3.3,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

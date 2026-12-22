@@ -4567,6 +4567,29 @@
       "pinterest_pin_id": "1021543128002830990",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-22T14:51:17Z"
+    },
+    {
+      "id": "2026-12-22-1-video",
+      "date": "2026-12-22",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 27,
+      "hook_text": "Add subtle depth to elements with box-shadow",
+      "image_headline": "Add subtle depth to elements with box-shadow",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "17982511797183597",
+      "pinterest_pin_id": "1021543128002841240",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-22/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-22/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-22",
+      "duration": 31.47,
+      "size_mb": 3.3,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-22T20:47:50Z"
     }
   ]
 }
