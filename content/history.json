@@ -4590,6 +4590,25 @@
       "size_mb": 3.3,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-22T20:47:50Z"
+    },
+    {
+      "id": "2026-12-23-2",
+      "date": "2026-12-23",
+      "slot": 2,
+      "topic": "How Long A Website Takes",
+      "fact_index": 18,
+      "seed_fact": "Two-week 'sprints' with weekly check-ins beat 8-week silent stretches. Insist on communication.",
+      "fresh_tip": true,
+      "image_style": "phone_mobile",
+      "image_headline": "Stop Waiting 8 Weeks for a Site",
+      "status": "published",
+      "media_id": "18102490229451447",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/9e513a47035f77f1eb624884bc744877a947629c/content/images/2026-12-23-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-23T08:59:37Z",
+      "pinterest_pin_id": "1021543128002856251",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-23T08:59:40Z"
     }
   ]
 }
