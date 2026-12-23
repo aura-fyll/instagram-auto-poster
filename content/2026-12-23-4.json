@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-23-4",
+  "date": "2026-12-23",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 20,
+  "seed_fact": "GitHub Sponsors: clients can set up recurring payments for maintenance contracts. Zero payment gateway.",
+  "fresh_tip": false,
+  "image_headline": "Never Lose Site Support",
+  "caption": "Tired of surprise fees for website maintenance? You can set up a simple recurring payment through GitHub Sponsors—no extra payment gateway, low fees, and your site stays fresh automatically. DM me to set up hassle-free maintenance for your site.\n\n#webdesign #smallbusiness #websitemaintenance #freelancewebdesigner #recurringpayments",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#websitemaintenance",
+    "#freelancewebdesigner",
+    "#recurringpayments"
+  ],
+  "image_file": "content/images/2026-12-23-4.png",
+  "image_filename": "2026-12-23-4.png",
+  "story_image_filename": "2026-12-23-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "palette_typography",
+  "style_index": 3,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d97b4efdc24c85b29751e096d839f2d6f75fdb04/content/images/2026-12-23-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d97b4efdc24c85b29751e096d839f2d6f75fdb04/content/images/2026-12-23-4-story.png"
+}

@@ -4609,6 +4609,25 @@
       "pinterest_pin_id": "1021543128002856251",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-23T08:59:40Z"
+    },
+    {
+      "id": "2026-12-23-4",
+      "date": "2026-12-23",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 20,
+      "seed_fact": "GitHub Sponsors: clients can set up recurring payments for maintenance contracts. Zero payment gateway.",
+      "fresh_tip": false,
+      "image_style": "palette_typography",
+      "image_headline": "Never Lose Site Support",
+      "status": "published",
+      "media_id": "18007185803801514",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d97b4efdc24c85b29751e096d839f2d6f75fdb04/content/images/2026-12-23-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-23T14:42:08Z",
+      "pinterest_pin_id": "1021543128002862753",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-23T14:42:12Z"
     }
   ]
 }
