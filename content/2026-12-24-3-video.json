@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-24-3-video",
+  "date": "2026-12-24",
+  "slot": "3",
+  "type": "video",
+  "topic": "github-freelancing",
+  "topic_pill": "GITHUB x FREELANCING",
+  "episode_number": 11,
+  "episode_total": 30,
+  "hook_text": "Instantly generate client style guides from Git",
+  "caption": "Instantly generate client style guides from Git\n\n1. Style guide workflow — Create a PDF guide automatically on each push\n2. Image optimization — Compress assets automatically before deployment\n3. Backup client repo — Create daily zip backup on S3\n\nGrab the workflow template now\n\n#githubactions #freelancetips #webdesignautomation #devworkflow #smallbiz",
+  "hashtags": [
+    "githubactions",
+    "freelancetips",
+    "webdesignautomation",
+    "devworkflow",
+    "smallbiz"
+  ],
+  "cta_text": "Grab the workflow template now",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-24/github-freelancing.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-24/github-freelancing-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-24",
+  "duration": 31.49,
+  "size_mb": 3.4,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}
