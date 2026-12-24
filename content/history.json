@@ -4674,6 +4674,25 @@
       "size_mb": 3.4,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
       "recorded_at": "2026-12-24T09:13:32Z"
+    },
+    {
+      "id": "2026-12-24-4",
+      "date": "2026-12-24",
+      "slot": 4,
+      "topic": "Signs You Need A Redesign",
+      "fact_index": 0,
+      "seed_fact": "If your site isn't mobile-friendly, Google penalizes it. You're losing SEO traffic every day.",
+      "fresh_tip": true,
+      "image_style": "before_after",
+      "image_headline": "Mobile‑unfriendly site hurts sales",
+      "status": "published",
+      "media_id": "18004532211019791",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/ec928f8b18652719bf536dc7a55bb607a4d3c068/content/images/2026-12-24-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-24T14:42:32Z",
+      "pinterest_pin_id": "1021543128002893755",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-24T14:42:35Z"
     }
   ]
 }
