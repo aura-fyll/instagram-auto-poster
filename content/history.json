@@ -4735,6 +4735,29 @@
       "pinterest_pin_id": "1021543128002926626",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-25T14:35:16Z"
+    },
+    {
+      "id": "2026-12-25-1-video",
+      "date": "2026-12-25",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 30,
+      "hook_text": "Your website should be your 24/7 salesperson",
+      "image_headline": "Your website should be your 24/7 salesperson",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18199817806398420",
+      "pinterest_pin_id": "1021543128002930665",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-25/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-25/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-25",
+      "duration": 24.32,
+      "size_mb": 2.4,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-25T17:23:03Z"
     }
   ]
 }
