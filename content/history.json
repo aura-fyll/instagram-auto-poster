@@ -4716,6 +4716,25 @@
       "size_mb": 2.2,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-24T17:28:37Z"
+    },
+    {
+      "id": "2026-12-25-4",
+      "date": "2026-12-25",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 18,
+      "seed_fact": "Secret scanning: GitHub alerts if you accidentally commit an API key. Saves you from a costly breach.",
+      "fresh_tip": false,
+      "image_style": "palette_typography",
+      "image_headline": "Stop accidental data leaks",
+      "status": "published",
+      "media_id": "18125283661976426",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d421e26f50ca8921ee1281fc620d1ff81cbe0c02/content/images/2026-12-25-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-25T14:35:13Z",
+      "pinterest_pin_id": "1021543128002926626",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-25T14:35:16Z"
     }
   ]
 }

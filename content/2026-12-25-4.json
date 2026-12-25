@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-25-4",
+  "date": "2026-12-25",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 18,
+  "seed_fact": "Secret scanning: GitHub alerts if you accidentally commit an API key. Saves you from a costly breach.",
+  "fresh_tip": false,
+  "image_headline": "Stop accidental data leaks",
+  "caption": "Did you know a simple typo in your website’s code can expose secret keys and cost you a breach? A quick scan catches these mistakes before they become expensive. DM me to secure your site.\n\n#webdesign #smallbusiness #websitesecurity #freelancewebdesigner #websiteredesign",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#websitesecurity",
+    "#freelancewebdesigner",
+    "#websiteredesign"
+  ],
+  "image_file": "content/images/2026-12-25-4.png",
+  "image_filename": "2026-12-25-4.png",
+  "story_image_filename": "2026-12-25-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "palette_typography",
+  "style_index": 3,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d421e26f50ca8921ee1281fc620d1ff81cbe0c02/content/images/2026-12-25-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/d421e26f50ca8921ee1281fc620d1ff81cbe0c02/content/images/2026-12-25-4-story.png"
+}
