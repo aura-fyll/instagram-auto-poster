@@ -4758,6 +4758,25 @@
       "size_mb": 2.4,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-25T17:23:03Z"
+    },
+    {
+      "id": "2026-12-26-2",
+      "date": "2026-12-26",
+      "slot": 2,
+      "topic": "Website Mistakes Losing You Clients",
+      "fact_index": 23,
+      "seed_fact": "External links opening in the same tab send visitors away forever. Use target='_blank'.",
+      "fresh_tip": false,
+      "image_style": "phone_mobile",
+      "image_headline": "Stop Losing Clients to Your Links",
+      "status": "published",
+      "media_id": "17923048839471768",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/0abc4ba93074a6478245e5613aefe93f8bac56ba/content/images/2026-12-26-2.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-26T08:55:45Z",
+      "pinterest_pin_id": "1021543128002950962",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-26T08:55:48Z"
     }
   ]
 }
