@@ -4800,6 +4800,25 @@
       "size_mb": 3.9,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-26T14:03:26Z"
+    },
+    {
+      "id": "2026-12-26-4",
+      "date": "2026-12-26",
+      "slot": 4,
+      "topic": "Signs You Need A Redesign",
+      "fact_index": -1,
+      "seed_fact": "If fewer than 2% of visitors click your ‘Buy Now’ button, your layout likely isn’t convincing enough—time for a redesign.",
+      "fresh_tip": true,
+      "image_style": "palette_typography",
+      "image_headline": "Your sales button is being ignored",
+      "status": "published",
+      "media_id": "18122784245035089",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/112d088eed0d35a46c4c0d7f5d6204804ec8c0b4/content/images/2026-12-26-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-26T16:37:14Z",
+      "pinterest_pin_id": "1021543128002960141",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-26T16:37:17Z"
     }
   ]
 }
