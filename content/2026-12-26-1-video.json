@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-26-1-video",
+  "date": "2026-12-26",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 1,
+  "episode_total": 31,
+  "hook_text": "Let your components adapt, not just the page",
+  "caption": "Let your components adapt, not just the page\n\n1. Define a container — Mark the parent element to trigger queries\n2. Write a query — Apply styles when container reaches a breakpoint\n3. Swap layouts — Switch from column to row inside container\n\nTry container queries today\n\n#css #webdesign #frontend #responsive #containerqueries",
+  "hashtags": [
+    "css",
+    "webdesign",
+    "frontend",
+    "responsive",
+    "containerqueries"
+  ],
+  "cta_text": "Try container queries today",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-26/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-26/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-26",
+  "duration": 36.44,
+  "size_mb": 3.9,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

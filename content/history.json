@@ -4777,6 +4777,29 @@
       "pinterest_pin_id": "1021543128002950962",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-26T08:55:48Z"
+    },
+    {
+      "id": "2026-12-26-1-video",
+      "date": "2026-12-26",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 1,
+      "hook_text": "Let your components adapt, not just the page",
+      "image_headline": "Let your components adapt, not just the page",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18152769598600080",
+      "pinterest_pin_id": "1021543128002956526",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-26/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-26/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-26",
+      "duration": 36.44,
+      "size_mb": 3.9,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-26T14:03:26Z"
     }
   ]
 }
