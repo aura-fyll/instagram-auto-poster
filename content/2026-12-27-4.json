@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-27-4",
+  "date": "2026-12-27",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 9,
+  "seed_fact": "Branch protection rules prevent accidental pushes to main. Clients never see a broken site.",
+  "fresh_tip": false,
+  "image_headline": "Never Let a Broken Page Lose a Customer",
+  "caption": "Ever worry a website update could break your store? I set up automatic safeguards that keep your live site running smoothly, so visitors never see a glitch. Want a site that’s always reliable? DM me for a quick audit.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteaudit #onlinemarketing",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteaudit",
+    "#onlinemarketing"
+  ],
+  "image_file": "content/images/2026-12-27-4.png",
+  "image_filename": "2026-12-27-4.png",
+  "story_image_filename": "2026-12-27-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "stats_callout",
+  "style_index": 4,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/651681481387043cfff0d67017903ef7d789d328/content/images/2026-12-27-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/651681481387043cfff0d67017903ef7d789d328/content/images/2026-12-27-4-story.png"
+}
