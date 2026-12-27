@@ -4838,6 +4838,29 @@
       "pinterest_pin_id": "1021543128002989760",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-27T14:17:42Z"
+    },
+    {
+      "id": "2026-12-27-1-video",
+      "date": "2026-12-27",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 2,
+      "hook_text": "Make your card grid auto-fit any screen",
+      "image_headline": "Make your card grid auto-fit any screen",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18142463677753367",
+      "pinterest_pin_id": "1021543128002993974",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-27/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-27/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-27",
+      "duration": 33.85,
+      "size_mb": 3.5,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-27T17:08:33Z"
     }
   ]
 }
