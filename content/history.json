@@ -4861,6 +4861,29 @@
       "size_mb": 3.5,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2026-12-27T17:08:33Z"
+    },
+    {
+      "id": "2026-12-28-1-video",
+      "date": "2026-12-28",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 3,
+      "hook_text": "3 website mistakes costing you clients",
+      "image_headline": "3 website mistakes costing you clients",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18064418144592483",
+      "pinterest_pin_id": "1021543128003029600",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-28/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-28/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-28",
+      "duration": 27.97,
+      "size_mb": 2.6,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-28T17:36:47Z"
     }
   ]
 }
