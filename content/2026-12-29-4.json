@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-29-4",
+  "date": "2026-12-29",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 6,
+  "seed_fact": "Reusable workflows: write your deploy once, call it from any client repo. Fix once, all clients benefit.",
+  "fresh_tip": false,
+  "image_headline": "One fix upgrades your whole site",
+  "caption": "Ever wish a website tweak could instantly benefit every page? I use automated workflows so a single update is applied across your whole site, meaning faster fixes and lower costs. DM me to see how your site can stay fresh with minimal hassle.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteupdates #digitalgrowth",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteupdates",
+    "#digitalgrowth"
+  ],
+  "image_file": "content/images/2026-12-29-4.png",
+  "image_filename": "2026-12-29-4.png",
+  "story_image_filename": "2026-12-29-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "browser_hero",
+  "style_index": 0,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/ab6acd634fa660bb6473783d15b351c00172925d/content/images/2026-12-29-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/ab6acd634fa660bb6473783d15b351c00172925d/content/images/2026-12-29-4-story.png"
+}
