@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-30-1-video",
+  "date": "2026-12-30",
+  "slot": "1",
+  "type": "video",
+  "topic": "web-design",
+  "topic_pill": "DAILY WEB DESIGN",
+  "episode_number": 5,
+  "episode_total": 31,
+  "hook_text": "Skeleton screens trick users into faster feels",
+  "caption": "Skeleton screens trick users into faster feels\n\n1. Placeholder Div — Add a gray block where content loads\n2. Pulse Animation — Use keyframes to simulate loading shimmer\n3. Swap Content — Replace skeleton with real data via JavaScript\n\nTry skeletons on your next site\n\n#webdesign #css #frontend #ui #loadingtips",
+  "hashtags": [
+    "webdesign",
+    "css",
+    "frontend",
+    "ui",
+    "loadingtips"
+  ],
+  "cta_text": "Try skeletons on your next site",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-30/web-design.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-30/web-design-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-30",
+  "duration": 26.5,
+  "size_mb": 3.0,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

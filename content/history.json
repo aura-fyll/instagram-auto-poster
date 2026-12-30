@@ -4945,6 +4945,29 @@
       "pinterest_pin_id": "1021543128003096525",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2026-12-30T14:55:47Z"
+    },
+    {
+      "id": "2026-12-30-1-video",
+      "date": "2026-12-30",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 5,
+      "hook_text": "Skeleton screens trick users into faster feels",
+      "image_headline": "Skeleton screens trick users into faster feels",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18507184108106075",
+      "pinterest_pin_id": "1021543128003101565",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-30/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2026-12-30/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2026-12-30",
+      "duration": 26.5,
+      "size_mb": 3.0,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2026-12-30T17:58:26Z"
     }
   ]
 }
