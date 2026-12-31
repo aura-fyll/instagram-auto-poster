@@ -4991,6 +4991,25 @@
       "size_mb": 2.4,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
       "recorded_at": "2026-12-31T09:47:19Z"
+    },
+    {
+      "id": "2026-12-31-4",
+      "date": "2026-12-31",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 10,
+      "seed_fact": "GitHub Issues as a helpdesk: clients email a special address, issues auto-create, you reply by email.",
+      "fresh_tip": false,
+      "image_style": "palette_typography",
+      "image_headline": "Never miss a client request",
+      "status": "published",
+      "media_id": "18196194331363043",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/fcec3b18e8cfcddf944b0f4d81bf5866ac08a5b3/content/images/2026-12-31-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2026-12-31T15:07:57Z",
+      "pinterest_pin_id": "1021543128003131570",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2026-12-31T15:08:00Z"
     }
   ]
 }
