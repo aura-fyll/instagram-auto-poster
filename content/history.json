@@ -5075,6 +5075,29 @@
       "pinterest_pin_id": "1021543128003166402",
       "pinterest_board_id": "1021543196668085616",
       "pinterest_published_at": "2027-01-01T15:40:08Z"
+    },
+    {
+      "id": "2027-01-01-1-video",
+      "date": "2027-01-01",
+      "slot": "video",
+      "type": "video",
+      "topic": "web-design",
+      "topic_pill": "DAILY WEB DESIGN",
+      "episode_number": 2,
+      "hook_text": "Never get stretched images again on any device",
+      "image_headline": "Never get stretched images again on any device",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "17975870829198748",
+      "pinterest_pin_id": "1021543128003171592",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2027-01-01/web-design.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2027-01-01/web-design-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2027-01-01",
+      "duration": 32.98,
+      "size_mb": 3.1,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
+      "recorded_at": "2027-01-01T18:31:03Z"
     }
   ]
 }
