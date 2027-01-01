@@ -5056,6 +5056,25 @@
       "size_mb": 2.8,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
       "recorded_at": "2027-01-01T10:05:29Z"
+    },
+    {
+      "id": "2027-01-01-4",
+      "date": "2027-01-01",
+      "slot": 4,
+      "topic": "GitHub Automation for Freelancers",
+      "fact_index": 19,
+      "seed_fact": "Codespaces: spin up a full dev environment in 30 seconds. Work on client projects from any device.",
+      "fresh_tip": false,
+      "image_style": "browser_hero",
+      "image_headline": "Your website, ready in minutes",
+      "status": "published",
+      "media_id": "17961563439318270",
+      "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/b914f22af46111ae5f7108e2ae3eae61d2df6aff/content/images/2027-01-01-4.png",
+      "detail": "Published via Composio",
+      "recorded_at": "2027-01-01T15:40:06Z",
+      "pinterest_pin_id": "1021543128003166402",
+      "pinterest_board_id": "1021543196668085616",
+      "pinterest_published_at": "2027-01-01T15:40:08Z"
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "id": "2027-01-01-4",
+  "date": "2027-01-01",
+  "slot": 4,
+  "topic": "GitHub Automation for Freelancers",
+  "fact_index": 19,
+  "seed_fact": "Codespaces: spin up a full dev environment in 30 seconds. Work on client projects from any device.",
+  "fresh_tip": false,
+  "image_headline": "Your website, ready in minutes",
+  "caption": "Ever wish your website could be updated instantly, no matter where you are? I use tools that spin up a complete development setup in seconds, so I can work on your site from any device and deliver changes faster. DM me to see how quickly your site can get a fresh look.\n\n#webdesign #smallbusiness #freelancewebdesigner #websiteupdates #digitalpresence",
+  "hashtags": [
+    "#webdesign",
+    "#smallbusiness",
+    "#freelancewebdesigner",
+    "#websiteupdates",
+    "#digitalpresence"
+  ],
+  "image_file": "content/images/2027-01-01-4.png",
+  "image_filename": "2027-01-01-4.png",
+  "story_image_filename": "2027-01-01-4-story.png",
+  "ai_generated": true,
+  "generator": "groq",
+  "image_style": "browser_hero",
+  "style_index": 0,
+  "image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/b914f22af46111ae5f7108e2ae3eae61d2df6aff/content/images/2027-01-01-4.png",
+  "story_image_url": "https://raw.githubusercontent.com/aura-fyll/instagram-auto-poster/b914f22af46111ae5f7108e2ae3eae61d2df6aff/content/images/2027-01-01-4-story.png"
+}
