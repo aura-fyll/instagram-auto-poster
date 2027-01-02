@@ -1,0 +1,28 @@
+{
+  "id": "2027-01-02-3-video",
+  "date": "2027-01-02",
+  "slot": "3",
+  "type": "video",
+  "topic": "github-freelancing",
+  "topic_pill": "GITHUB x FREELANCING",
+  "episode_number": 3,
+  "episode_total": 30,
+  "hook_text": "Turn design drafts into live previews instantly",
+  "caption": "Turn design drafts into live previews instantly\n\n1. Preview Branch — Create a temporary site for each PR\n2. Auto Screenshot — Capture page image after each deploy\n3. Expire Previews — Auto-delete old preview sites nightly\n\nAdd this to your repo now\n\n#githubactions #freelancetips #webdesign #automation #previewdeploy",
+  "hashtags": [
+    "githubactions",
+    "freelancetips",
+    "webdesign",
+    "automation",
+    "previewdeploy"
+  ],
+  "cta_text": "Add this to your repo now",
+  "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2027-01-02/github-freelancing.mp4",
+  "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2027-01-02/github-freelancing-cover.jpg",
+  "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2027-01-02",
+  "duration": 30.34,
+  "size_mb": 3.2,
+  "handle": "@visualhookdesign",
+  "fresh_episode": true,
+  "portfolio_link": "https://professional-x.github.io/visualhk-designs/"
+}

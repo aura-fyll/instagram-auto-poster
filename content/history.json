@@ -5098,6 +5098,29 @@
       "size_mb": 3.1,
       "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: web-design",
       "recorded_at": "2027-01-01T18:31:03Z"
+    },
+    {
+      "id": "2027-01-02-3-video",
+      "date": "2027-01-02",
+      "slot": "video",
+      "type": "video",
+      "topic": "github-freelancing",
+      "topic_pill": "GITHUB x FREELANCING",
+      "episode_number": 3,
+      "hook_text": "Turn design drafts into live previews instantly",
+      "image_headline": "Turn design drafts into live previews instantly",
+      "seed_fact": "",
+      "image_style": "video_reel",
+      "status": "published",
+      "media_id": "18125683712080863",
+      "pinterest_pin_id": "1021543128003196080",
+      "video_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2027-01-02/github-freelancing.mp4",
+      "cover_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/download/daily/2027-01-02/github-freelancing-cover.jpg",
+      "release_url": "https://github.com/aura-fyll/instagram-auto-poster/releases/tag/daily/2027-01-02",
+      "duration": 30.34,
+      "size_mb": 3.2,
+      "detail": "Video Reel (IG) + cover pin (Pinterest). Topic: github-freelancing",
+      "recorded_at": "2027-01-02T09:33:01Z"
     }
   ]
 }
